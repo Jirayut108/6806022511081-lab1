@@ -18,7 +18,7 @@ test('CP5: แสดงรายการอุปกรณ์พร้อมส
   await vi.waitFor(() => {
     const rows = document.querySelectorAll('#equipment-list li')
     expect(rows.length, 'ยังไม่มี <li> ครบตามจำนวนอุปกรณ์ใน #equipment-list').toBe(
-      testItems.length,
+      testItems.length, 
     )
   })
 
